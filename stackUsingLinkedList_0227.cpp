@@ -40,3 +40,9 @@ public:
         top = top->next;
         cout << "Pop value: " << temp->data << endl;
     }
+    void peek()
+    {
+        if (top == NULL)
+        {
+            cout << "List is empty." << endl;
+        }
